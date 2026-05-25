@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AXIS Motion Lab</title>
+  <style>
+    :root {
+      --bg: #080c10;
+      --surface: #0f1923;
+      --accent: #00f5ff;
+      --text: #e0e8f0;
+      --muted: #7a8fa6;
+      --border: #1e2d3d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 1rem 4rem;
+    }
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 0.4rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding-top: 2.5rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 0.9rem; }
+    ul {
+      margin: 0.5rem 0 1rem 1.4rem;
+    }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.15rem 0.6rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: 0.5rem;
+      vertical-align: middle;
+    }
+    .lang-toggle {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .lang-toggle button {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 0.3rem 0.9rem;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.15s;
+    }
+    .lang-toggle button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer {
+      max-width: 720px;
+      margin: 3rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AXIS Motion Lab</h1>
+  <p>Privacy Policy <span class="badge">Last updated: May 25, 2026</span></p>
+  <div class="lang-toggle">
+    <button class="active" onclick="setLang('en')">English</button>
+    <button onclick="setLang('es')">Español</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
+  <div data-lang="en" class="visible">
+
+    <h2>1. Who We Are</h2>
+    <p>
+      AXIS Motion Lab ("AXIS", "we", "us") is a fitness and health tracking application
+      developed by Alejandro Álvarez. If you have any questions about this policy, contact us at
+      <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>.
+    </p>
+
+    <h2>2. What Data We Collect</h2>
+    <p>We collect only the data necessary to provide the service:</p>
+
+    <p><strong>Account &amp; Profile Data</strong></p>
+    <ul>
+      <li>Email address (used for authentication)</li>
+      <li>Display name</li>
+      <li>Gender, date of birth, weight, height, and fitness goal — entered voluntarily during onboarding</li>
+      <li>Selected subscription plan (Basic, Plus, Pro)</li>
+    </ul>
+
+    <p><strong>Health &amp; Fitness Data (HealthKit)</strong></p>
+    <ul>
+      <li>Daily steps and active calories</li>
+      <li>Heart rate and heart rate variability (HRV)</li>
+      <li>Sleep duration and phases</li>
+      <li>Workout history (type, duration, calories)</li>
+    </ul>
+    <p>
+      HealthKit data is read directly from Apple Health on your device. It is used solely to
+      display your personal statistics inside the app.
+    </p>
+
+    <p><strong>Activity Data You Log</strong></p>
+    <ul>
+      <li>Workout sessions recorded through the app</li>
+      <li>Nutrition entries (food name, calories, macros)</li>
+    </ul>
+
+    <p><strong>Technical Data</strong></p>
+    <ul>
+      <li>Crash reports and error logs (anonymous, no personal identifiers)</li>
+      <li>App version and OS version</li>
+    </ul>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li>To provide, maintain, and improve AXIS features</li>
+      <li>To display your personal fitness dashboard, progress, and statistics</li>
+      <li>To enable social features (friend connections, competitions) when you opt in</li>
+      <li>To send you optional push notifications about your goals</li>
+      <li>To comply with legal obligations</li>
+    </ul>
+    <p>
+      <strong>We do not use your data for advertising, profiling, or sale to third parties.</strong>
+      HealthKit data is never used for advertising, market research, or any purpose other than
+      providing features directly to you.
+    </p>
+
+    <h2>4. HealthKit — Special Notice</h2>
+    <p>
+      AXIS accesses Apple HealthKit data only to display your personal fitness information within
+      the app. In compliance with Apple's guidelines and applicable law:
+    </p>
+    <ul>
+      <li>HealthKit data is not shared with any third party, advertiser, or analytics provider.</li>
+      <li>HealthKit data is not used to derive information unrelated to health and fitness.</li>
+      <li>You can revoke HealthKit access at any time from <em>Settings &gt; Privacy &amp; Security &gt; Health</em> on your iPhone.</li>
+    </ul>
+
+    <h2>5. Data Storage and Security</h2>
+    <p>
+      Your account and activity data is stored in Supabase (PostgreSQL), hosted on AWS
+      infrastructure. Data is encrypted in transit (TLS 1.2+) and at rest.
+      Row-Level Security (RLS) ensures each user can only access their own data.
+    </p>
+    <p>
+      HealthKit data is processed on-device and is not stored on our servers beyond
+      what you explicitly log through the app.
+    </p>
+
+    <h2>6. Data Sharing</h2>
+    <p>We share your data only in these limited circumstances:</p>
+    <ul>
+      <li><strong>Supabase</strong> — our database and authentication provider (data processor)</li>
+      <li><strong>Expo / EAS</strong> — app update delivery service (no user data transmitted)</li>
+      <li><strong>Legal obligations</strong> — if required by law, court order, or governmental authority</li>
+    </ul>
+    <p>We do not sell, rent, or share your personal data with advertisers or data brokers.</p>
+
+    <h2>7. Social Features</h2>
+    <p>
+      When you use friend connections or competitions, limited profile information (display name,
+      friend code, and aggregate competition scores) is visible to users you have connected with.
+      You can remove connections at any time from within the app.
+    </p>
+
+    <h2>8. Data Retention</h2>
+    <p>
+      We retain your data for as long as your account is active. If you delete your account,
+      all personal data is permanently deleted within 30 days, except where retention is required
+      by law.
+    </p>
+
+    <h2>9. Your Rights (GDPR)</h2>
+    <p>
+      If you are located in the European Economic Area, you have the following rights regarding
+      your personal data:
+    </p>
+    <ul>
+      <li><strong>Access</strong> — request a copy of your data</li>
+      <li><strong>Rectification</strong> — correct inaccurate data</li>
+      <li><strong>Erasure</strong> — request deletion of your account and data</li>
+      <li><strong>Portability</strong> — receive your data in a machine-readable format</li>
+      <li><strong>Objection</strong> — object to processing in certain circumstances</li>
+      <li><strong>Restriction</strong> — request that we limit processing of your data</li>
+    </ul>
+    <p>
+      To exercise any of these rights, contact us at
+      <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>.
+      We will respond within 30 days.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>
+      AXIS is not directed at children under 16. We do not knowingly collect personal data from
+      anyone under 16. If you believe a child has provided us with personal data, please contact
+      us and we will delete it promptly.
+    </p>
+
+    <h2>11. Push Notifications</h2>
+    <p>
+      We may send push notifications to remind you of your goals and activity. You can disable
+      notifications at any time from your device's Settings app.
+    </p>
+
+    <h2>12. Changes to This Policy</h2>
+    <p>
+      We may update this policy from time to time. We will notify you of significant changes
+      through the app or by email. The "Last updated" date at the top reflects the most recent
+      revision.
+    </p>
+
+    <h2>13. Contact</h2>
+    <p>
+      AXIS Motion Lab<br />
+      Developer: Alejandro Álvarez<br />
+      Email: <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>
+    </p>
+
+  </div><!-- /en -->
+
+  <!-- ═══════════════════════════ ESPAÑOL ═══════════════════════════ -->
+  <div data-lang="es">
+
+    <h2>1. Quiénes somos</h2>
+    <p>
+      AXIS Motion Lab ("AXIS", "nosotros") es una aplicación de seguimiento de fitness y salud
+      desarrollada por Alejandro Álvarez. Si tienes alguna pregunta sobre esta política, contáctanos en
+      <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>.
+    </p>
+
+    <h2>2. Qué datos recopilamos</h2>
+    <p>Solo recopilamos los datos necesarios para prestar el servicio:</p>
+
+    <p><strong>Datos de cuenta y perfil</strong></p>
+    <ul>
+      <li>Dirección de correo electrónico (usada para autenticación)</li>
+      <li>Nombre de usuario</li>
+      <li>Género, fecha de nacimiento, peso, altura y objetivo de fitness — introducidos voluntariamente durante el onboarding</li>
+      <li>Plan de suscripción seleccionado (Basic, Plus, Pro)</li>
+    </ul>
+
+    <p><strong>Datos de salud y actividad (HealthKit)</strong></p>
+    <ul>
+      <li>Pasos diarios y calorías activas</li>
+      <li>Frecuencia cardíaca y variabilidad de la frecuencia cardíaca (HRV)</li>
+      <li>Duración y fases del sueño</li>
+      <li>Historial de entrenamientos (tipo, duración, calorías)</li>
+    </ul>
+    <p>
+      Los datos de HealthKit se leen directamente desde Apple Health en tu dispositivo.
+      Se utilizan únicamente para mostrar tus estadísticas personales dentro de la app.
+    </p>
+
+    <p><strong>Datos de actividad que registras</strong></p>
+    <ul>
+      <li>Sesiones de entrenamiento registradas a través de la app</li>
+      <li>Entradas de nutrición (nombre del alimento, calorías, macros)</li>
+    </ul>
+
+    <p><strong>Datos técnicos</strong></p>
+    <ul>
+      <li>Informes de fallos y registros de errores (anónimos, sin identificadores personales)</li>
+      <li>Versión de la app y del sistema operativo</li>
+    </ul>
+
+    <h2>3. Cómo usamos tus datos</h2>
+    <ul>
+      <li>Para proporcionar, mantener y mejorar las funciones de AXIS</li>
+      <li>Para mostrar tu panel de fitness personal, progreso y estadísticas</li>
+      <li>Para activar las funciones sociales (conexiones de amigos, competiciones) cuando lo eliges</li>
+      <li>Para enviarte notificaciones push opcionales sobre tus objetivos</li>
+      <li>Para cumplir con las obligaciones legales</li>
+    </ul>
+    <p>
+      <strong>No usamos tus datos para publicidad, perfilado ni para venderlos a terceros.</strong>
+      Los datos de HealthKit nunca se utilizan para publicidad, estudios de mercado ni para
+      ningún propósito que no sea proporcionarte funciones directamente.
+    </p>
+
+    <h2>4. HealthKit — Aviso especial</h2>
+    <p>
+      AXIS accede a los datos de Apple HealthKit solo para mostrar tu información personal de
+      fitness dentro de la app. En cumplimiento de las directrices de Apple y la ley aplicable:
+    </p>
+    <ul>
+      <li>Los datos de HealthKit no se comparten con ningún tercero, anunciante ni proveedor de análisis.</li>
+      <li>Los datos de HealthKit no se utilizan para derivar información no relacionada con la salud y el fitness.</li>
+      <li>Puedes revocar el acceso a HealthKit en cualquier momento desde <em>Ajustes &gt; Privacidad y seguridad &gt; Salud</em> en tu iPhone.</li>
+    </ul>
+
+    <h2>5. Almacenamiento y seguridad de datos</h2>
+    <p>
+      Tu cuenta y los datos de actividad se almacenan en Supabase (PostgreSQL), alojado en la
+      infraestructura de AWS. Los datos están cifrados en tránsito (TLS 1.2+) y en reposo.
+      La seguridad a nivel de fila (RLS) garantiza que cada usuario solo pueda acceder a sus
+      propios datos.
+    </p>
+    <p>
+      Los datos de HealthKit se procesan en el dispositivo y no se almacenan en nuestros servidores
+      más allá de lo que registras explícitamente a través de la app.
+    </p>
+
+    <h2>6. Compartición de datos</h2>
+    <p>Solo compartimos tus datos en estas circunstancias limitadas:</p>
+    <ul>
+      <li><strong>Supabase</strong> — nuestro proveedor de base de datos y autenticación (encargado del tratamiento)</li>
+      <li><strong>Expo / EAS</strong> — servicio de entrega de actualizaciones de la app (no se transmiten datos de usuario)</li>
+      <li><strong>Obligaciones legales</strong> — si lo exige la ley, una resolución judicial o una autoridad gubernamental</li>
+    </ul>
+    <p>No vendemos, alquilamos ni compartimos tus datos personales con anunciantes o intermediarios de datos.</p>
+
+    <h2>7. Funciones sociales</h2>
+    <p>
+      Cuando usas las conexiones de amigos o las competiciones, información limitada del perfil
+      (nombre de usuario, código de amigo y puntuaciones agregadas de competición) es visible para
+      los usuarios con los que te has conectado. Puedes eliminar conexiones en cualquier momento
+      desde la app.
+    </p>
+
+    <h2>8. Conservación de datos</h2>
+    <p>
+      Conservamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, todos los
+      datos personales se eliminan de forma permanente en un plazo de 30 días, excepto cuando la
+      conservación sea obligatoria por ley.
+    </p>
+
+    <h2>9. Tus derechos (RGPD)</h2>
+    <p>
+      Si te encuentras en el Espacio Económico Europeo, tienes los siguientes derechos sobre
+      tus datos personales:
+    </p>
+    <ul>
+      <li><strong>Acceso</strong> — solicitar una copia de tus datos</li>
+      <li><strong>Rectificación</strong> — corregir datos inexactos</li>
+      <li><strong>Supresión</strong> — solicitar la eliminación de tu cuenta y datos</li>
+      <li><strong>Portabilidad</strong> — recibir tus datos en un formato legible por máquina</li>
+      <li><strong>Oposición</strong> — oponerte al tratamiento en determinadas circunstancias</li>
+      <li><strong>Limitación</strong> — solicitar que limitemos el tratamiento de tus datos</li>
+    </ul>
+    <p>
+      Para ejercer cualquiera de estos derechos, contáctanos en
+      <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>.
+      Responderemos en un plazo de 30 días.
+    </p>
+
+    <h2>10. Privacidad de los menores</h2>
+    <p>
+      AXIS no está dirigida a menores de 16 años. No recopilamos conscientemente datos
+      personales de menores de 16 años. Si crees que un menor nos ha proporcionado datos
+      personales, contáctanos y los eliminaremos de inmediato.
+    </p>
+
+    <h2>11. Notificaciones push</h2>
+    <p>
+      Podemos enviar notificaciones push para recordarte tus objetivos y actividad. Puedes
+      desactivar las notificaciones en cualquier momento desde los Ajustes de tu dispositivo.
+    </p>
+
+    <h2>12. Cambios en esta política</h2>
+    <p>
+      Podemos actualizar esta política periódicamente. Te notificaremos los cambios significativos
+      a través de la app o por correo electrónico. La fecha de "Última actualización" en la parte
+      superior refleja la revisión más reciente.
+    </p>
+
+    <h2>13. Contacto</h2>
+    <p>
+      AXIS Motion Lab<br />
+      Desarrollador: Alejandro Álvarez<br />
+      Email: <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a>
+    </p>
+
+  </div><!-- /es -->
+
+</main>
+
+<footer>
+  <p>© 2026 AXIS Motion Lab · Alejandro Álvarez · <a href="mailto:alex5101993@gmail.com">alex5101993@gmail.com</a></p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('visible', el.dataset.lang === lang);
+    });
+    document.querySelectorAll('.lang-toggle button').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase().startsWith(lang));
+    });
+  }
+</script>
+
+</body>
+</html>
